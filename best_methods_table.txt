@@ -1,0 +1,22 @@
+% Best Methods Summary Table
+% Shows the top-performing method for each soil constituent
+
+\begin{table}[htbp]
+\centering
+\caption{Best performing models for each soil constituent}
+\label{tab:best_methods_summary}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Soil Constituent} & \textbf{Best Model} & \textbf{R\textsuperscript{2}} \\
+\midrule
+Clay Content & Enhanced NN PCA 40 & 0.839 \\
+Ph & Extra Trees No Scaling (deriv) & 0.765 \\
+Organic Carbon & Xgboost No Scaling (deriv) & 0.697 \\
+Magnesium & Enhanced NN PCA 20 & 0.656 \\
+Sodium & Enhanced NN PCA 120 & 0.654 \\
+Calcium & Extra Trees No Scaling (deriv) & 0.599 \\
+Organic Nitrogen & Nusvr PCA 70 & 0.445 \\
+Potassium & Extra Trees No Scaling (deriv) & 0.343 \\
+\bottomrule
+\end{tabular}
+\end{table}
